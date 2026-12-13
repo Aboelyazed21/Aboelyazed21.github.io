@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>أبو اليزيد حاتم | مواقع للمطاعم والمشاريع الصغيرة</title>
+<meta name="description" content="مواقع عربية سريعة للمطاعم والمشاريع الصغيرة في مصر: منيو بالأسعار، صور، واتساب للطلب. ببني الموقع الأول وبعدين تدفع. باقات من ٢٥٠٠ جنيه.">
+<meta name="theme-color" content="#0f0d0b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="أبو اليزيد حاتم | مواقع للمطاعم">
+<meta property="og:description" content="موقع مطعمك جاهز تشوفه قبل ما تدفع. باقات من ٢٥٠٠ جنيه.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0f0d0b; --ink2:#171310; --card:#1d1815; --line:#2e2620;
+  --cream:#f7f1e8; --muted:#b9aa99; --amber:#e0a03a; --amber2:#f2c078;
+  --green:#25d366; --greenInk:#06301a;
+  --pad:20px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0; background:var(--ink); color:var(--cream);
+  font-family:"Cairo",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+  line-height:1.7; -webkit-font-smoothing:antialiased}
+a{color:inherit; text-decoration:none}
+.wrap{max-width:960px; margin-inline:auto; padding-inline:var(--pad)}
+h1,h2,h3{margin:0; line-height:1.25; font-weight:900; letter-spacing:-.2px}
+p{margin:0}
+.btn{white-space:nowrap; display:inline-flex; align-items:center; justify-content:center; gap:9px;
+  padding:14px 22px; border-radius:999px; font-weight:800; font-size:15.5px;
+  border:1px solid transparent; transition:.18s; cursor:pointer}
+.btn-wa{background:var(--green); color:var(--greenInk); box-shadow:0 12px 28px rgba(37,211,102,.24)}
+.btn-wa:active{transform:scale(.99)}
+.btn-ghost{border-color:#3a2f26; color:var(--cream); background:#1a1512}
+.btn-ghost:hover{border-color:var(--amber)}
+.btn svg{width:19px; height:19px; flex:none}
+
+/* top bar */
+.topbar{position:sticky; top:0; z-index:30; background:rgba(15,13,11,.92);
+  backdrop-filter:blur(10px); border-bottom:1px solid var(--line)}
+.topbar-in{display:flex; align-items:center; justify-content:space-between; gap:12px; height:62px}
+.brand{display:flex; align-items:center; gap:10px; font-weight:900}
+.brand .mark{width:34px; height:34px; border-radius:10px; background:var(--amber);
+  color:#2a1c06; display:grid; place-items:center; font-size:16px; font-weight:900}
+.brand small{display:block; font-size:11.5px; font-weight:600; color:var(--muted); letter-spacing:.02em}
+.topbar .btn{padding:10px 14px; font-size:13.5px}
+.topbar .btn .lbl-long{display:none}
+@media(min-width:520px){.topbar .btn .lbl-long{display:inline}.topbar .btn .lbl-short{display:none}}
+
+/* hero */
+.hero{padding:56px 0 44px; border-bottom:1px solid var(--line);
+  background:radial-gradient(900px 380px at 80% -10%, rgba(224,160,58,.13), transparent 70%)}
+.kicker{display:inline-flex; align-items:center; gap:8px; font-size:12.5px; font-weight:700;
+  color:var(--amber2); border:1px solid #4a3517; background:#20170c; padding:7px 14px; border-radius:999px}
+.kicker .dot{width:7px; height:7px; border-radius:50%; background:var(--amber)}
+.hero h1{font-size:clamp(30px,8.4vw,54px); margin-top:18px; max-width:20ch}
+.hero h1 span{color:var(--amber)}
+.hero .lede{margin-top:16px; font-size:16.5px; color:#ddd0c0; max-width:52ch}
+.hero-cta{display:flex; flex-wrap:wrap; gap:10px; margin-top:26px}
+.stats{display:flex; flex-wrap:wrap; gap:26px; margin-top:34px; padding-top:22px; border-top:1px solid var(--line)}
+.stat b{display:block; font-size:20px; font-weight:900; color:var(--cream)}
+.stat span{font-size:12.5px; color:var(--muted)}
+
+/* section head */
+section{padding:54px 0}
+.sec-head{margin-bottom:24px}
+.eyebrow{font-size:11.5px; font-weight:800; letter-spacing:.16em; color:var(--amber); text-transform:uppercase}
+.sec-head h2{font-size:clamp(24px,6.4vw,36px); margin-top:8px}
+.sec-head p{margin-top:10px; color:var(--muted); font-size:14.5px; max-width:56ch}
+
+/* packages */
+.packs{display:grid; gap:16px}
+.pack{background:var(--card); border:1px solid var(--line); border-radius:18px; padding:22px; position:relative}
+.pack.hot{border-color:#5a3f13; box-shadow:0 18px 50px rgba(224,160,58,.1)}
+.pack .tag{position:absolute; top:-11px; inset-inline-start:20px; background:var(--amber); color:#2a1c06;
+  font-size:11.5px; font-weight:900; padding:4px 12px; border-radius:999px}
+.pack h3{font-size:19px}
+.pack .price{margin-top:8px; font-size:30px; font-weight:900; color:var(--amber2); letter-spacing:-.5px}
+.pack .price small{font-size:14px; font-weight:700; color:var(--muted)}
+.pack .who{margin-top:6px; font-size:13.5px; color:var(--muted)}
+.pack ul{list-style:none; margin:16px 0 0; padding:0; display:grid; gap:9px}
+.pack li{display:flex; gap:9px; font-size:14px; color:#e6dbcd}
+.pack li svg{width:17px; height:17px; flex:none; margin-top:4px}
+.pack li.yes svg{color:var(--green)}
+.pack li.no{color:#a89a8b}
+.pack li.no svg{color:#8a6f52}
+.pack .divider{height:1px; background:var(--line); margin:18px 0 14px}
+.pack .sub{font-size:11.5px; font-weight:800; letter-spacing:.1em; color:var(--muted); text-transform:uppercase; margin-bottom:10px}
+
+/* work */
+.works{display:grid; gap:14px}
+.work{display:flex; align-items:center; justify-content:space-between; gap:14px;
+  background:var(--ink2); border:1px solid var(--line); border-radius:16px; padding:18px 20px}
+.work .n{display:block; font-weight:900; font-size:16.5px}
+.work .m{display:block; font-size:13px; color:var(--muted); margin-top:3px}
+.work .go{font-size:13.5px; font-weight:800; color:var(--amber2); white-space:nowrap; display:inline-flex; align-items:center; gap:6px}
+.work .go svg{width:15px; height:15px}
+.allworks{margin-top:16px; display:flex; justify-content:flex-start}
+.note{margin-top:14px; font-size:12.5px; color:#8f8275}
+
+/* why */
+.why{display:grid; gap:14px}
+.why .item{display:flex; gap:14px; background:var(--ink2); border:1px solid var(--line); border-radius:16px; padding:18px}
+.why .num{width:34px; height:34px; border-radius:10px; background:#241a10; color:var(--amber);
+  display:grid; place-items:center; font-weight:900; flex:none}
+.why b{display:block; font-size:15.5px}
+.why span{font-size:14px; color:var(--muted)}
+
+/* contact */
+.contact{border-top:1px solid var(--line); background:linear-gradient(180deg,#15100c,#0f0d0b)}
+.contact h2{font-size:clamp(24px,6.6vw,38px)}
+.contact p{margin-top:12px; color:var(--muted); font-size:15px; max-width:48ch}
+.contact .btn{margin-top:24px}
+
+footer{padding:34px 0 40px; border-top:1px solid var(--line); color:#8f8275; font-size:12.5px}
+footer b{color:var(--cream); font-weight:800}
+
+@media(min-width:760px){
+  :root{--pad:28px}
+  .hero{padding:76px 0 56px}
+  .packs{grid-template-columns:repeat(3,1fr); align-items:start}
+  .pack{padding:26px 22px}
+  .works{grid-template-columns:1fr 1fr}
+  .why{grid-template-columns:1fr 1fr}
+  .topbar .btn{padding:11px 20px; font-size:14.5px}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top">
+      <span class="mark">أ</span>
+      <span>أبو اليزيد حاتم<small>استوديو مواقع للمطاعم</small></span>
+    </a>
+    <a class="btn btn-wa" href="https://wa.me/201060965014?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A3%D8%A8%D9%88%20%D8%A7%D9%84%D9%8A%D8%B2%D9%8A%D8%AF%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%B5%D9%81%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.7-1.2-4.4-3.9-4.6-4.1-.1-.2-1-1.3-1-2.5s.6-1.8.8-2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.8-1c.2-.2.3-.2.6-.1l2 1c.3.1.4.2.5.3.1.2.1.7-.1 1.2Z"/></svg>
+      <span class="lbl-long">كلمني على واتساب</span><span class="lbl-short">واتساب</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <span class="kicker"><span class="dot"></span> مواقع للمطاعم والمشاريع الصغيرة في مصر</span>
+      <h1>موقع مطعمك، جاهز تشوفه <span>قبل ما تدفع</span>.</h1>
+      <p class="lede">بعمل مواقع عربية سريعة على الموبايل: منيو بالأسعار، صور، مواعيد، وزرار واتساب للطلب. بتبني الموقع الأول، بتشوفه شغال على اسم مطعمك، وبعدين نتكلم في الفلوس.</p>
+      <div class="hero-cta">
+        <a class="btn btn-wa" href="https://wa.me/201060965014?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A3%D8%A8%D9%88%20%D8%A7%D9%84%D9%8A%D8%B2%D9%8A%D8%AF%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%B5%D9%81%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.7-1.2-4.4-3.9-4.6-4.1-.1-.2-1-1.3-1-2.5s.6-1.8.8-2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.8-1c.2-.2.3-.2.6-.1l2 1c.3.1.4.2.5.3.1.2.1.7-.1 1.2Z"/></svg>
+          كلمني على واتساب
+        </a>
+        <a class="btn btn-ghost" href="#work">شوف شغل حقيقي</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>٣٠</b><span>صفحة ديمو لمطاعم</span></div>
+        <div class="stat"><b>٣-٧ أيام</b><span>مدة التسليم</span></div>
+        <div class="stat"><b>عربي RTL</b><span>وسريع على الموبايل</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">الباقات والأسعار</div>
+        <h2>أسعار واضحة من الأول</h2>
+        <p>الأسعار بالجنيه المصري. الدومين بيتدفع سنوي لشركة الدومين (حوالي ١٠ دولار في السنة) وبيبقى باسمك انت، مش باسمي.</p>
+      </div>
+
+      <div class="packs">
+        <div class="pack">
+          <h3>منيو صفحة واحدة</h3>
+          <div class="price">٢٬٥٠٠ <small>جنيه</small></div>
+          <div class="who">للمطعم اللي عايز لينك واحد في البايو.</div>
+          <div class="divider"></div>
+          <div class="sub">اللي بتاخده</div>
+          <ul>
+            <li class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg> صفحة واحدة عربي RTL</li>
+            <li class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg> المنيو كامل بالأسعار</li>
+            <li class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg> صور، مواعيد، ومكان المطعم</li>
+            <li class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg> زرار واتساب للطلب</li>
+            <li class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg> تسليم في ٣-٤ أيام</li>
+            <li class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg> تعديلين مجاناً</li>
+          </ul>
+          <div class="divider"></div>
+          <div class="sub">اللي مش شامل</div>
+          <ul>
+            <li class="no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M18 6 6 18M6 6l12 12"/></svg> الدومين (حوالي ١٠ دولار/سنة عليك)</li>
+            <li class="no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M18 6 6 18M6 6l12 12"/></svg> تصوير الأكل</li>
+            <li class="no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M18 6 6 18M6 6l12 12"/></svg> إدارة السوشيال ميديا</li>
+            <li class="no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M18 6 6 18M6 6l12 12"/></svg> تحديث المنيو بعد التسليم</li>
+          </ul>
+        </div>
+
+        <div class="pack hot">
+          <span class="tag">الأكثر طلباً</span>
+          <h3>موقع كامل للمطعم</h3>
+          <div class="price">٤٬٠٠٠ <small>جنيه</small></div>
+          <div class="who">للمطعم اللي عايز حاجة تكبر معاه.</div>
+          <div class="divider"></div>
+          <div class="sub">اللي بتاخده</div>
+          <ul>
+            <li class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg> كل اللي في باقة المنيو</li>
+            <li class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg> صفحات زيادة: عن المطعم، الفروع، الوظائف</li>
+            <li class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg> جاليري صور أكبر وخريطة واتجاهات</li>
+            <li class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg> ربط الدومين باسم المطعم</li>
+            <li class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg> سرعة وتهيئة أساسية لجوجل</li>
+            <li class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg> تسليم في ٥-٧ أيام + ٣ تعديلات</li>
+          </ul>
+          <div class="divider"></div>
+          <div class="sub">اللي مش شامل</div>
+          <ul>
+            <li class="no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M18 6 6 18M6 6l12 12"/></svg> الدومين (حوالي ١٠ دولار/سنة عليك)</li>
+            <li class="no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M18 6 6 18M6 6l12 12"/></svg> تصوير الأكل</li>
+            <li class="no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M18 6 6 18M6 6l12 12"/></svg> إعلانات وحملات ممولة</li>
+            <li class="no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M18 6 6 18M6 6l12 12"/></svg> المتابعة الشهرية (باقة لوحدها)</li>
+          </ul>
+        </div>
+
+        <div class="pack">
+          <h3>متابعة وتحديث شهري</h3>
+          <div class="price">٥٠٠ <small>جنيه / شهر</small></div>
+          <div class="who">بعد التسليم، الموقع بيفضل محدّث.</div>
+          <div class="divider"></div>
+          <div class="sub">اللي بتاخده</div>
+          <ul>
+            <li class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg> تحديث الأسعار والمنيو</li>
+            <li class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg> تغيير الصور والعروض</li>
+            <li class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg> نسخة احتياطية ومتابعة إن الموقع شغال</li>
+            <li class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg> تعديلات صغيرة ورد على أي مشكلة تقنية</li>
+          </ul>
+          <div class="divider"></div>
+          <div class="sub">اللي مش شامل</div>
+          <ul>
+            <li class="no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M18 6 6 18M6 6l12 12"/></svg> تصميم جديد من الصفر</li>
+            <li class="no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M18 6 6 18M6 6l12 12"/></svg> صفحات إضافية كبيرة</li>
+            <li class="no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M18 6 6 18M6 6l12 12"/></svg> إدارة سوشيال أو إعلانات</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" style="border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">الشغل</div>
+        <h2>افتح واحدة منهم دلوقتي</h2>
+        <p>٣٠ صفحة عملتها لمطاعم حقيقية في القاهرة والجيزة والإسكندرية. دي أحسن تلاتة، وكلهم شغالين على الموبايل:</p>
+      </div>
+      <div class="works">
+        <a class="work" href="https://aboelyazed21.github.io/restaurant-demo/demos/ticotaco-eg/" target="_blank" rel="noopener">
+          <span><span class="n">تيكو تاكو</span><span class="m">مكسيكي · مدينة نصر، القاهرة</span></span>
+          <span class="go">شوف الديمو <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M14 5l-7 7 7 7"/></svg></span>
+        </a>
+        <a class="work" href="https://aboelyazed21.github.io/restaurant-demo/demos/roof-207/" target="_blank" rel="noopener">
+          <span><span class="n">روف 207</span><span class="m">مشاوي وكافيه · الجيزة</span></span>
+          <span class="go">شوف الديمو <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M14 5l-7 7 7 7"/></svg></span>
+        </a>
+        <a class="work" href="https://aboelyazed21.github.io/restaurant-demo/demos/thecoverestaurant-eg/" target="_blank" rel="noopener">
+          <span><span class="n">ذا كوف</span><span class="m">مأكولات بحرية · سيدي جابر، الإسكندرية</span></span>
+          <span class="go">شوف الديمو <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M14 5l-7 7 7 7"/></svg></span>
+        </a>
+        <a class="work" href="https://aboelyazed21.github.io/restaurant-demo/" target="_blank" rel="noopener">
+          <span><span class="n">الموقع الأساسي</span><span class="m">نار وفحم · مشويات على الفحم</span></span>
+          <span class="go">شوف الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M14 5l-7 7 7 7"/></svg></span>
+        </a>
+      </div>
+      <p class="note">المنيو والصور في صفحات الديمو نماذج توضيحية — بتتبدل بمنيو وصور المطعم الحقيقية.</p>
+    </div>
+  </section>
+
+  <section id="why" style="border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">ليه أنا</div>
+        <h2>أربع حاجات بتفرق</h2>
+      </div>
+      <div class="why">
+        <div class="item">
+          <div class="num">١</div>
+          <div><b>ببني الموقع الأول</b><span>الديمو اللي بتشوفه هو موقعك الحقيقي على اسم مطعمك، مش صورة موك أب. تدفع لما تشوفه شغال.</span></div>
+        </div>
+        <div class="item">
+          <div class="num">٢</div>
+          <div><b>التسليم بأيام مش شهور</b><span>صفحة المنيو في ٣-٤ أيام، والموقع الكامل في أسبوع. بتبدأ تشتغل على طول.</span></div>
+        </div>
+        <div class="item">
+          <div class="num">٣</div>
+          <div><b>الموقع ملكك</b><span>الكود والحسابات باسمك. مفيش اشتراك شهري إجباري ومفيش قفل من عندي لو حبيت تغير.</span></div>
+        </div>
+        <div class="item">
+          <div class="num">٤</div>
+          <div><b>عربي صح وسريع</b><span>مبني RTL من الأول، وبيفتح في ثانية على نت الموبايل — أغلب زباينك بيفتحوا من التليفون.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="eyebrow">كلمني</div>
+      <h2>عندك مطعم وعايز تشوف موقعك؟</h2>
+      <p>ابعتلي اسم المطعم والمنطقة على واتساب، وبرد عليك في نفس اليوم بفكرة وشكل مبدئي.</p>
+      <a class="btn btn-wa" href="https://wa.me/201060965014?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A3%D8%A8%D9%88%20%D8%A7%D9%84%D9%8A%D8%B2%D9%8A%D8%AF%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%B5%D9%81%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.7-1.2-4.4-3.9-4.6-4.1-.1-.2-1-1.3-1-2.5s.6-1.8.8-2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.8-1c.2-.2.3-.2.6-.1l2 1c.3.1.4.2.5.3.1.2.1.7-.1 1.2Z"/></svg>
+        ابدأ على واتساب
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>أبو اليزيد حاتم</b> · مواقع للمطاعم والمشاريع الصغيرة · صفحات عربية سريعة على الموبايل
+  </div>
+</footer>
+
+</body>
+</html>
